@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Account Self-Bot
 // @namespace    https://github.com/chirag127
-// @version      1.0.0
+// @version      1.0.1
 // @description  Bulk-delete your own Discord messages and bulk-unfollow (Discord/Twitter/X) at a human pace with a built-in delay. Own-accounts-only, low ban-risk. No UI floater — settings open from the right-click context menu only.
 // @author       chirag127
 // @license      MIT
@@ -13,6 +13,10 @@
 // @grant        none
 // @run-at       document-idle
 // @noframes
+// @homepageURL  https://github.com/chirag127/account-selfbot-userscript
+// @supportURL   https://github.com/chirag127/account-selfbot-userscript/issues
+// @updateURL    https://raw.githubusercontent.com/chirag127/account-selfbot-userscript/main/account-selfbot.user.js
+// @downloadURL  https://raw.githubusercontent.com/chirag127/account-selfbot-userscript/main/account-selfbot.user.js
 // ==/UserScript==
 
 (function () {

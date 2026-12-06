@@ -13,7 +13,7 @@ Automates bulk actions on the user's **own account** at a human pace:
 
 ## Install
 
-[Install account-selfbot-userscript.user.js](https://github.com/chirag127/account-selfbot-userscript/raw/main/account-selfbot-userscript.user.js)
+[Install account-selfbot.user.js](https://github.com/chirag127/account-selfbot-userscript/raw/main/account-selfbot.user.js)
 
 ## Use
 

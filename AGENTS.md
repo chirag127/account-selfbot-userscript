@@ -1,6 +1,6 @@
 # AGENTS.md - account-selfbot-userscript
 
-Single-file userscript. `account-selfbot-userscript.user.js` at repo root IS the product.
+Single-file userscript. `account-selfbot.user.js` at repo root IS the product.
 No build, no deps, `@grant none`.
 
 ## Method
@@ -36,7 +36,7 @@ Shared guide: https://github.com/chirag127/userscript-install-guide
 
 ## Test
 
-`sctl install ./account-selfbot-userscript.user.js`, open a Discord channel with your
+`sctl install ./account-selfbot.user.js`, open a Discord channel with your
 own messages, right-click → **Bulk delete own messages**, confirm the dry-run toast
 shows the count. Then flip dry-run OFF and confirm the messages are deleted at the
 configured pace.
