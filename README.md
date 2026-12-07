@@ -51,6 +51,26 @@ All actions respect:
 - Per-session cap: 50 default; configurable
 - No credential theft, no session injection, no multi-account
 
+## Configuration
+
+Settings live in `localStorage` under the key `account-selfbot`. Defaults:
+`enabled: true`, `delayMs: 2000`, `dryRun: true`, `maxPerSession: 50`.
+Change them from the right-click menu (Dry run toggle, Delay, Max per session).
+Each action adds 0-499 ms of random jitter to the delay.
+
+## Test
+
+No automated tests. Syntax check: `node --check account-selfbot.user.js`.
+Manual: install the script, open a Discord channel, right-click, pick
+**Bulk delete own messages**, and confirm the dry-run toast shows a count.
+
+## Project layout
+
+- `account-selfbot.user.js` - the whole product (no build, no deps)
+- `AGENTS.md` - agent instructions
+- `okf/` - knowledge bundle (architecture, commands, decisions)
+- `LICENSE` - MIT
+
 ## License
 
 [MIT](LICENSE) © 2026 chirag127
